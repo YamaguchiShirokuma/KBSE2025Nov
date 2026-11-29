@@ -1,1 +1,2 @@
 mtsa-minimise-20250731.jar filter=lfs diff=lfs merge=lfs -text
+mtsa_minimise/maven-root/mtsa/lib/synoptic/synoptic/1.0/synoptic-1.0.jar filter=lfs diff=lfs merge=lfs -text

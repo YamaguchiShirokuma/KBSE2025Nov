@@ -1,0 +1,5 @@
+.DS_Store
+/maven-root/lib/
+/maven-root/mtsa/dependency-reduced-pom.xml
+/maven-root/mtsa/log.out
+/maven-root/mtsa/lib/synoptic/synoptic/1.0/sedcJFeOP
